@@ -6,6 +6,9 @@ public class tomodachi {
     private int energy;
     private boolean happiness;
     private boolean sadness;
+    private boolean hasJob;
+    private boolean isAlive;
+    private int iq;
     
     public tomodachi(String name){
         this.name = name;
@@ -15,6 +18,10 @@ public class tomodachi {
         energy = 100;
         happiness = true;
         sadness = false;
+        hasJob = false;
+        isAlive = true;
+        iq = 100;
+
     }
     
     public String toString(){

@@ -76,9 +76,54 @@ public class cimonyoungjit
             else{
                 System.out.println("Cimon couldn't find a job since the job market is really competitive. Try again later.");
             }
+        }
+            else if (option == 7){
+                System.out.println("You and Cimon went out to look for some trouble.");
+                int fightselection = (int)(Math.random()*(5-1+1)+1);
+                int JobOnTheLine = (int)(Math.random()*(4-1+1)+1);
+                if (fightselection == 1){
+                    System.out.println("Cimon decided to jump a granny in the alleyway. He obviously won.");
+                }
+                else if (fightselection == 2){
+                    System.out.println("Cimon decided to jump a group of gang members in the alleyway. He somehow won being very bruised in the end.");
+                }
+                else if (fightselection == 3){
+                    System.out.println("Cimon decided to jump Donny in the alleyway. Cimon obviously won.");
+                }
+                else if (fightselection == 4){
+                    System.out.println("Cimon decided to jump Mike Tyson in the alleyway. He got folded.");
+                }
+                else{
+                    System.out.println("Cimon decided to jump Bruce Banner in the alleyway. Bruce turned into the Hulk and left Cimon into critical condition.");
+                }
+            }
+            
+            else if (option == 8){
+                System.out.println("You made Cimon hit the books. He's getting smarter!");
+            }
+            else if (option == 9){
+                System.out.println("You made Cimon take a shower. He is sqeaky clean now. However, he hates shower and now potentially hates you.");
+            }
+            else if (option == 10){
+                System.out.println("You made Cimon hit a 360 no scope.");
+                int threesixty = (int)(Math.random()*(2-1+1)+1);
+                if (threesixty == 1){
+                    System.out.println("Cimon landed the 360 no scope perfectly");
+                }
+                else{
+                    System.out.println("Cimon missed the 360 no scope. How pathetic.");
+                }
+            }
+            else if (option == 11){
+                System.out.println("Exiting");
+            }
+            else{
+                System.out.println("Invalid try a valid option");
+            }
 
 
         }
+
 
         
 
@@ -86,8 +131,6 @@ public class cimonyoungjit
 
 
 
-        System.out.println(pet);
 
 
     }
-}
