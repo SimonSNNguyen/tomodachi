@@ -25,7 +25,44 @@ public class tomodachi {
     }
     
     public String toString(){
-       return name + " Weight:" + weight + " Health:" + health + " Hunger:" + hunger + " Energy:" + energy + " Happiness:" + happiness + " Sadness:" + sadness;
+       return name + " Weight:" + weight + " Health:" + health + " Hunger:" + hunger + " Energy:" + energy + " Happiness:" + happiness + " Sadness:" + sadness + " Employment:" + hasJob + " Alive:" + isAlive + " IQ:" + iq;
+    }
+
+    public int getWeight() {
+        return weight;
+    }
+
+    public int getHealth() {
+        return health;
+    }
+
+    public int getHunger() {
+        return hunger;
+    }
+
+    public int getEnergy() {
+        return energy;
+    }
+    
+    public boolean isHappiness() {
+        return happiness;
+    }
+
+    public boolean isSadness() {
+        return sadness;
+    }
+
+    public boolean isHasJob() {
+        return hasJob;
+    }
+
+    public boolean isAlive() {
+
+        return isAlive;
+    }
+
+    public int getIq() {
+        return iq;
     }
     
 }
