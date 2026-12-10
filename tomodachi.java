@@ -9,6 +9,12 @@ public class tomodachi {
     private boolean hasJob;
     private boolean isAlive;
     private int iq;
+
+
+
+
+
+
     
     public tomodachi(String name){
         this.name = name;
@@ -64,5 +70,107 @@ public class tomodachi {
     public int getIq() {
         return iq;
     }
+
+
+
+
+    public static final int foodValue = 20;
+
+    public void feed(int foodValue){
+        hunger -= foodValue;
+        if (hunger < 0){
+            hunger = 0;
+        }
+    }
+
+
+    public static final int playtime = 20;
+
+    public void play(){
+        energy -= playtime;
+        if (energy <= 0){
+            isAlive = false;
+        }
+        happiness = true;
+
+    }
+
+
+    public static final int sleepy = 40;
+
+    public void sleep(){
+        energy += sleepy;
+        hunger -= sleepy/2;
+        if (hunger >= 100){
+            isAlive = false;
+        }
+
+    }
+
+    public static final int ignorep = 20;
     
+    public void ignore(){
+        energy -= ignorep;
+        if (energy <= 0){
+            isAlive = false;
+        }
+        hunger += ignorep;
+        if (hunger >= 100){
+            isAlive = false;
+        }
+        sadness = true;
+
+    }
+
+
+
+    public void getajob(){
+        hasJob = true;
+
+    }
+
+    public static final int damage = 20;
+
+    public void winfight(){
+        happiness = true;
+        health -= damage;
+        if (health <= 0){
+            isAlive = false;
+        }
+        energy -= damage;
+        if (energy <= 0){
+            isAlive = false;
+        }
+
+    }
+
+    public static final int brutaldamage = 70;
+    public void losefight(){
+        happiness = false;
+        health -= brutaldamage;
+        if (health <= 0){
+            isAlive = false;
+        }
+        energy -= brutaldamage;
+        if (energy <= 0){
+            isAlive = false;
+        }
+    }
+
+    //public void schooling
+
+    //public void bubblebath
+
+    //public void trickshot(boolean)
+
+
+
+
+
+
+
+
+
+
+
 }

@@ -95,7 +95,7 @@ public class cimonyoungjit
                     }
                     else if (fightselection == 4){
                         System.out.println("Cimon decided to jump Mike Tyson in the alleyway. He got folded.");
-                        if (JobOnTHeLine == 1){
+                        if (JobOnTheLine == 1){
                             System.out.println("Boss heard about this and fired you");
                         }
                     }
