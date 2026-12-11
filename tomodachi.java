@@ -73,16 +73,21 @@ public class tomodachi {
 
 
 
-
+    //eating method
     public static final int foodValue = 20;
 
-    public void feed(int foodValue){
+    public void feed(){
         hunger -= foodValue;
         if (hunger < 0){
             hunger = 0;
         }
+        weight += foodValue;
+        if (weight <= 0 || weight >= 500){
+            isAlive = false;
+        }
     }
 
+    //playing method
 
     public static final int playtime = 20;
 
@@ -92,20 +97,28 @@ public class tomodachi {
             isAlive = false;
         }
         happiness = true;
+        sadness = false;
+        weight -= playtime;
+        if (weight <= 0 || weight >= 500){
+            isAlive = false;
+        }
 
     }
 
+    //sleeping method
 
     public static final int sleepy = 40;
 
     public void sleep(){
         energy += sleepy;
-        hunger -= sleepy/2;
+        hunger += sleepy/2;
         if (hunger >= 100){
             isAlive = false;
         }
 
     }
+
+    //neglecting method
 
     public static final int ignorep = 20;
     
@@ -119,20 +132,33 @@ public class tomodachi {
             isAlive = false;
         }
         sadness = true;
+        happiness = false;
+        weight -= ignorep;
+        if (weight <= 0 || weight >= 500){
+            isAlive = false;
+        }
 
     }
 
 
+    //job methods
 
     public void getajob(){
         hasJob = true;
 
     }
 
+    public void loseajob(){
+        hasJob = false;
+    }
+
+
+    //fightining method
     public static final int damage = 20;
 
     public void winfight(){
         happiness = true;
+        sadness = false;
         health -= damage;
         if (health <= 0){
             isAlive = false;
@@ -141,12 +167,14 @@ public class tomodachi {
         if (energy <= 0){
             isAlive = false;
         }
+        iq -= 10;
 
     }
 
     public static final int brutaldamage = 70;
     public void losefight(){
         happiness = false;
+        sadness = true;
         health -= brutaldamage;
         if (health <= 0){
             isAlive = false;
@@ -155,13 +183,48 @@ public class tomodachi {
         if (energy <= 0){
             isAlive = false;
         }
+        iq -= 30;
     }
 
-    //public void schooling
+    //school method
 
-    //public void bubblebath
+    public static final int brainpower = 20;
 
-    //public void trickshot(boolean)
+    public void schooling(){
+        iq += 20;
+        sadness = true;
+        happiness = false;
+
+    }
+
+    //showering method
+    public static final int bathing = 10;
+    public void bubblebath(){
+        health += bathing;
+        energy += bathing;
+        sadness = true;
+        happiness = false;
+    }
+
+    //trickshot method
+    
+    public void trickshotlanded(){
+        happiness = true;
+        sadness = false;
+        energy -= 30;
+        if (energy <= 0){
+            isAlive = false;
+        }
+    }
+
+    public void trickshotmissed(){
+        happiness = false;
+        sadness = true;
+        energy -= 40;
+        if (energy <= 0){
+            isAlive = false;
+        }
+    }
 
 
 
