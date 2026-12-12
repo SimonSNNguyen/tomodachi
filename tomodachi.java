@@ -12,7 +12,12 @@ public class tomodachi {
 
 
 
-
+    public void setName(String name){
+        this.name = name;
+    }
+    public tomodachi(){
+        this("Pet");
+    }
 
 
     

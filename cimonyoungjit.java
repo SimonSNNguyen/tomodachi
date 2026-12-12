@@ -5,9 +5,8 @@ public class cimonyoungjit
 {
     public static void main(String[] args)
     {
-        tomodachi pet = new tomodachi("Cimon");
-
-
+        tomodachi pet = new tomodachi();
+        pet.setName("Cimon");
 
         //User options
 
